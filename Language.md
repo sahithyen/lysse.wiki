@@ -70,13 +70,13 @@ There are two rotate operations. `<-` shifts right and puts the LSB to the MSB. 
 0b10000010 <- 2 // 0b00001010
 ```
 
-If you use numbers with the operators `and`, `or`, `xor` or 'neg', the logic is applied bitwise.
+If you use numbers with the operators `and`, `or`, `xor` or 'not', the logic is applied bitwise.
 
 ```
 0b10101010 and 0b11110000 // 0b10100000
 0b10101010 or 0b11110000 // 0b11110000
 0b10101010 xor 0b11110000 // 0b01011010
-neg 0b10101010 // 0b01010101
+not 0b10101010 // 0b01010101
 ```
 
 ## Comparison
