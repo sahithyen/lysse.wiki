@@ -146,8 +146,8 @@ You can't change the size of a array after declaration and the size must be fixe
 You can access and manipulate single bits of a number by using `<index>`.
 
 ```
-let sixteen = 0b00000000
-sixteen<5> = true // 0b00010000
+let sixteen : 0b00000000
+sixteen<5> : true // 0b00010000
 ```
 
 A single bit is treated as a boolean.
@@ -165,9 +165,9 @@ if a = 2 {
   foo()
 } elif a = 4 {
   bar()
-  a = 2
+  a : 2
 } else {
-  a = 4
+  a : 4
 }
 ```
 
@@ -178,8 +178,8 @@ In many languages a for-loop is a powerful structure. In Lysse it is even more p
 Let's begin with the for-loop you are probably familiar with.
 
 ```
-for let i : 0; i < 8; i = i + 1 {
-  a<i> = 1
+for let i : 0; i < 8; i : i + 1 {
+  a<i> : 1
 }
 ```
 
@@ -225,10 +225,10 @@ fun sum(a int, b int) int {
 Here are example function calls.
 
 ```
-let a = foo()
-let b = 2
+let a : foo()
+let b : 2
 
-let c = sum(a, b)
+let c : sum(a, b)
 ```
 
 # Scope
