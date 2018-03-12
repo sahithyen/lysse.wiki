@@ -273,8 +273,8 @@ fun GetMeaningOfLife() {
 You can use the Foo package as following.
 
 ```
-import ./foo.ly
-import ./binary_display.ly
+import './foo.ly'
+import './binary_display.ly'
 
 if not Foo.LysseIsAwesome {
   let a : GetMeaningOfLife()
