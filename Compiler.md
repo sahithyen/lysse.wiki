@@ -5,51 +5,51 @@ The compiler of Lysse is written in Go. It has five stages which are very common
 Here is an overview of every stage and the input/output of every stage.
 
 ```
-           Lysse                                                                                                                          
-             |                                                                                                                            
-             |                                                                                                                            
-            \|                                                                                                                            
-  +---------------------+                                                                                                                 
-  |                     |                                                                                                                 
-  |      Scanning       |                                                                                                                 
-  |                     |                                                                                                                 
-  +---------------------+                                                                                                                 
-             |                                                                                                                            
-             | Tokens                                                                                                                     
-            \|                                                                                                                            
-  +---------------------+                                                                                                                 
-  |                     |                                                                                                                 
-  |       Parsing       |                                                                                                                 
-  |                     |                                                                                                                 
-  +---------------------+                                                                                                                 
-             |                                                                                                                           
-             | Syntax tree                                                                                                                
-            \|                                                                                                                            
-  +---------------------+                                                                                                                 
-  |                     |                                                                                                                 
-  |      Analysis       |                                                                                                                 
-  |                     |                                                                                                                 
-  +---------------------+                                                                                                                 
-             |                                                                                                                            
-             | Attributed syntax tree                                                                                                     
-            \|                                                                                                                            
-  +---------------------+                                                                                                                 
-  |                     |                                                                                                                 
-  |     Optimizing      |                                                                                                                 
-  |                     |                                                                                                                 
-  +---------------------+                                                                                                                 
-             |                                                                                                                            
-             | Attributed syntax tree                                                                                                     
-            \|                                                                                                                            
-  +---------------------+                                                                                                                 
-  |                     |                                                                                                                 
-  |   Code generation   |                                                                                                                 
-  |                     |                                                                                                                 
-  +---------------------+                                                                                                                 
-             |                                                                                                                            
-             |                                                                                                                            
-            \|                                                                                                                            
-        Machine code                                                                                                                     
+           Lysse
+             |
+             |
+            \|
+  +---------------------+
+  |                     |
+  |      Scanning       |
+  |                     |
+  +---------------------+
+             |
+             | Tokens
+            \|
+  +---------------------+
+  |                     |
+  |       Parsing       |
+  |                     |
+  +---------------------+
+             |
+             | Syntax tree
+            \|
+  +---------------------+
+  |                     |
+  |      Analysis       |
+  |                     |
+  +---------------------+
+             |
+             | Attributed syntax tree
+            \|
+  +---------------------+
+  |                     |
+  |     Optimizing      |
+  |                     |
+  +---------------------+
+             |
+             | Attributed syntax tree
+            \|
+  +---------------------+
+  |                     |
+  |   Code generation   |
+  |                     |
+  +---------------------+
+             |
+             |
+            \|
+        Machine code
 ```
 
 Every stage will be described in a seperate chapter.
