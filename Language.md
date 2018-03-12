@@ -5,8 +5,8 @@ Lysse is specifically designed for PIC16F6XX. As this µC has many constraints (
 Pick your first glance at Lysse:
 
 ```
-import time
-import io
+import 'time'
+import 'io'
 
 // Setup
 IO.selectBank(1)
