@@ -1,5 +1,20 @@
 The scanner returns the corresponding tokens from the Lysse code.
 
+# Token
+
+A token has a type, text, start position and end position.
+
+```
++-----------------+
+| Token           |
++-----------------+
+| Type: string    |
+| Text: string    |
+| Start: Position |
+| End: Position   |
++-----------------+
+```
+
 # Tokens
 
 ## Keywords
