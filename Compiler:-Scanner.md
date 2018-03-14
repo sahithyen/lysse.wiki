@@ -2,33 +2,6 @@ The scanner returns the corresponding tokens from the Lysse code.
 
 # Tokens
 
-## Literals
-
-| Token      | RegEx | 
-|------------|-------| 
-| L_SQ_BRACK | `\[`  | 
-| R_SQ_BRACK | `\]`  | 
-| L_RO_BRACK | `\(`  | 
-| R_RO_BRACK | `\)`  | 
-| L_CU_BRACK | `\{`  | 
-| R_CU_BRACK | `\}`  | 
-| COMMA      | `,`   | 
-| PLUS       | `\+`  | 
-| MINUS      | `-`   | 
-| DIVISION   | `/`   | 
-| TIMES      | `\*`  | 
-| L_ROTATE   | `<-`  | 
-| R_ROTATE   | `->`  | 
-| EQUAL      | `=`   | 
-| INEQUAL    | `!=`  | 
-| SMALLER    | `<`   | 
-| SMALLER_EQ | `<=`  | 
-| GREATER    | `>`   | 
-| GREATER_EQ | `>=`  | 
-| COLON      | `:`   | 
-| SEMICOLON  | `;`   | 
-| DOT        | `.`   | 
-
 ## Keywords
 
 | Token    | RegEx      | 
@@ -63,3 +36,30 @@ The scanner returns the corresponding tokens from the Lysse code.
 | BIN_NUMBER | `0x[0-1]+`            | 
 | STRING     | `'.*'`                | 
 | NAME       | `[A-Za-z][A-Za-z0-9]` | 
+
+## Operators and other
+
+| Token      | RegEx | 
+|------------|-------| 
+| L_SQ_BRACK | `\[`  | 
+| R_SQ_BRACK | `\]`  | 
+| L_RO_BRACK | `\(`  | 
+| R_RO_BRACK | `\)`  | 
+| L_CU_BRACK | `\{`  | 
+| R_CU_BRACK | `\}`  | 
+| COMMA      | `,`   | 
+| PLUS       | `\+`  | 
+| MINUS      | `-`   | 
+| DIVISION   | `/`   | 
+| TIMES      | `\*`  | 
+| L_ROTATE   | `<-`  | 
+| R_ROTATE   | `->`  | 
+| EQUAL      | `=`   | 
+| INEQUAL    | `!=`  | 
+| SMALLER    | `<`   | 
+| SMALLER_EQ | `<=`  | 
+| GREATER    | `>`   | 
+| GREATER_EQ | `>=`  | 
+| COLON      | `:`   | 
+| SEMICOLON  | `;`   | 
+| DOT        | `.`   | 
