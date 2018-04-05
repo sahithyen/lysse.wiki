@@ -1,4 +1,4 @@
-The compiler of Lysse is written in Go. It has five stages which are very common in compilers.
+The compiler of Lysse is written in C. It has five stages which are very common in compilers.
 
 # Pipeline
 
